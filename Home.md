@@ -4,20 +4,20 @@
 
 ## قوانین نامگذاری حتما رعایت شود 
 
-اسامی تمامی متغیرها و نام ها مثل ستون ها و غیره کامل باشد (مختصر نباشد);
-کنترلر : UserController
-نام جدول دیتابیس : posts , project_tasks
-نام جداول پیوت : post_user
-نام ستون های جدول : title , post_body
-کلید خارجی : user_id , lottery_stock_id
-نام متغیرها : user bannedUsers allBannedUsers
-نام مدل(کلاس) : User , ForumThread
-پراپرتی های مدل (کلاس) :‌ title , updated_at
-متدهای مدل (کلاس) : get , getAll
-تعریف روابط : hasOne -> phone , hasMany -> postAuthors
-نام تریت ها : Dispachable , Notifiable
-نام بلید ها : all.blade.php , all_posts.blade.php
-نام روت ها : sourcename.actionname photos.edit
+### اسامی تمامی متغیرها و نام ها مثل ستون ها و غیره کامل باشد (مختصر نباشد)
+### کنترلر : UserController
+### نام جدول دیتابیس : posts , project_tasks
+### نام جداول پیوت : post_user
+### نام ستون های جدول : title , post_body
+### کلید خارجی : user_id , lottery_stock_id
+### نام متغیرها : user bannedUsers allBannedUsers
+### نام مدل(کلاس) : User , ForumThread
+### پراپرتی های مدل (کلاس) :‌ title , updated_at
+### متدهای مدل (کلاس) : get , getAll
+### تعریف روابط : hasOne -> phone , hasMany -> postAuthors
+### نام تریت ها : Dispachable , Notifiable
+### نام بلید ها : all.blade.php , all_posts.blade.php
+### نام روت ها : sourcename.actionname photos.edit
 
 
 
