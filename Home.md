@@ -18,6 +18,7 @@
 ### نام تریت ها : Dispachable , Notifiable
 ### نام بلید ها : all.blade.php , all_posts.blade.php
 ### نام روت ها : sourcename.actionname photos.edit
+نام مایگریشن : create_users_table , add_columnname_to_tablename_table
 
 
 
