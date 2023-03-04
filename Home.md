@@ -14,12 +14,13 @@
 ### نام مدل(کلاس) : User , ForumThread
 ### پراپرتی های مدل (کلاس) :‌ title , updated_at
 ### متدهای مدل (کلاس) : get , getAll
-### تعریف روابط : hasOne -> phone , hasMany -> postAuthors
+### تعریف روابط : hasOne,belongsTo -> phone , all Others-> articleComments
 ### نام تریت ها : Dispachable , Notifiable
 ### نام بلید ها : all.blade.php , all_posts.blade.php
-### نام روت ها : sourcename.actionname , photos.edit
-نام مایگریشن : create_users_table , add_columnname_to_tablename_table
-
+### نام روت ها : sourcename.actionname , photos.edit , users.show_active
+### نام مایگریشن : create_users_table , add_columnname_to_tablename_table
+### نام کانفیگ و فایل های زبان : articles_enabled
+نام اینترفیس ها: Authenticatable
 
 
 ## هر فیچری که اضافه می شود حتما یک بار با تست مرج شود.
