@@ -20,7 +20,7 @@
 ### نام روت ها : sourcename.actionname , photos.edit , users.show_active
 ### نام مایگریشن : create_users_table , add_columnname_to_tablename_table
 ### نام کانفیگ و فایل های زبان : articles_enabled
-نام اینترفیس ها: Authenticatable
+### نام اینترفیس ها: Authenticatable
 
 
 ## هر فیچری که اضافه می شود حتما یک بار با تست مرج شود.
