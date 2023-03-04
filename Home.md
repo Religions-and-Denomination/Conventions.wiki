@@ -17,6 +17,8 @@
 تعریف روابط : hasOne -> phone , hasMany -> postAuthors
 نام تریت ها : Dispachable , Notifiable
 نام بلید ها : all.blade.php , all_posts.blade.php
+نام روت ها : sourcename.actionname photos.edit
+
 
 
 ## هر فیچری که اضافه می شود حتما یک بار با تست مرج شود.
